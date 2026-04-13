@@ -5,7 +5,7 @@ Personal `tmux` config.
 ## Files
 
 - `tmux.conf`: main config
-- `colors.conf`: theme variables
+- `clrs.conf`: base16 color scheme
 - `plugins/`: TPM plugins, ignored by Git
 
 ## Features
@@ -56,10 +56,10 @@ copy mode:
 
 ## Notes
 
-Colors are loaded from `colors.conf`:
+Colors are loaded from `clrs.conf`:
 
 ```tmux
-source-file -q ~/.config/tmux/colors.conf
+source-file -q ~/.config/tmux/clrs.conf
 ```
 
 `-q` means tmux skips it silently if the file does not exist.
