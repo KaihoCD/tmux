@@ -5,7 +5,7 @@ Personal tmux configuration with base16 colors.
 ## Install
 
 ```bash
-git clone <repo> ~/.config/tmux
+git clone https://github.com/KaihoCD/tmux ~/.config/tmux
 git clone https://github.com/tmux-plugins/tpm ~/.config/tmux/plugins/tpm
 ```
 
